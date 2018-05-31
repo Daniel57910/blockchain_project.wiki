@@ -14,6 +14,10 @@ Data Structures - Linked List Implementation in JS:
 
 https://medium.com/front-end-hacking/data-structures-linked-list-implementation-in-js-3beb48ff49cd\
 
+The Little Guid of Linked List in JavaScript:
+
+https://hackernoon.com/the-little-guide-of-linked-list-in-javascript-9daf89b63b54
+
 Why is there no Linked List in Ruby? (Interesting further reading):
 
 https://www.sitepoint.com/rubys-missing-data-structure/
