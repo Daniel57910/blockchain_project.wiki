@@ -20,3 +20,7 @@ https://www.youtube.com/watch?v=HneatE69814
 
 Miner rewards & Transactions - Blockchain in Javascript (part 3):
 https://www.youtube.com/watch?v=fRV6cGXVQ4I
+
+Github repo for above project:
+
+https://github.com/SavjeeTutorials/SavjeeCoin
