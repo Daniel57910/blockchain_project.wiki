@@ -6,7 +6,11 @@ Naivecoin: a tutorial for building a cryptocurrency (In Typescript: Statically-t
 
 https://lhartikk.github.io/
 
-Youtube Tutorials:
+CryptoZombies - Solidity Tutorial Game:
+
+https://cryptozombies.io/
+
+## Youtube Tutorials:
 
 Create a blockchain with JavaScript (Blockchain, part 1):
 https://www.youtube.com/watch?v=zVqczFZr124
